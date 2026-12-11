@@ -1,0 +1,14 @@
+# Core data science stack
+numpy>=1.26
+pandas>=2.1
+matplotlib>=3.8
+seaborn>=0.13
+
+# Machine learning
+# (>=1.4 is required for sklearn.metrics.root_mean_squared_error)
+scikit-learn>=1.4
+
+# Jupyter environment
+jupyter>=1.0
+notebook>=7.0
+ipykernel>=6.25
